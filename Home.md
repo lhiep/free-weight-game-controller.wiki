@@ -4,6 +4,7 @@ Welcome to my GitHub repository for the Free Weight Game Controller Project. Thi
 ### DEMO
 NOTE: The demo video has voice over. Please turn on sound for description.  
 [Click here or the thumbnail below to view the demo video](https://www.youtube.com/watch?v=GNgz_vPB7HU)
+
 [![Thumbnail](https://img.youtube.com/vi/GNgz_vPB7HU/0.jpg)](https://youtu.be/GNgz_vPB7HU)
 
 ### WIKI
